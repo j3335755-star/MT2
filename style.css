@@ -1,0 +1,85 @@
+
+html {
+  background-color: #f1f5fa;
+}
+body {
+  font-family: Verdana, sans-serif;
+  max-width: 800px;
+  margin: 20px auto;
+  padding-bottom: 25px;
+  background-color: white;
+  border: 3px solid #1f4872;
+  border-radius: 14px;
+}
+h1 {
+  margin: 0;
+  padding: 15px 20px;
+  background-color: #0c2b55;
+  color: white;
+  border-radius: 10px;
+}
+
+p {
+  padding: 0 20px;
+  color: #44546a;
+}
+form {
+  width: 80%;
+  margin: auto;
+  padding: 10px 30px 20px;
+  background-color: #f8fbff;
+  border: 2px solid #c5d8ea;
+  border-radius: 12px;
+  text-align: center;
+}
+
+h2 {
+  color: #0c2b55;
+  text-align: left;
+}
+
+table {
+  width: 100%;
+  text-align: left;
+}
+
+td {
+  padding: 6px;
+  font-size: 14px;
+  color: #22344d;
+}
+
+td:first-child {
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="file"],
+select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 7px;
+  background-color: white;
+  border: 1px solid #93aac6;
+  border-radius: 6px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  margin: 15px 5px 0;
+  padding: 10px 25px;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+input[type="submit"] {
+  background-color: #1673d1;
+}
+
+input[type="reset"] {
+  background-color: #596b80;
+}
